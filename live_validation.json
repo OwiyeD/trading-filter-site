@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-24T15:14:43Z",
+  "generated_at": "2026-12-27T13:46:44Z",
   "pt01_start": "2026-06-25",
   "pt01_end": "2026-09-25",
-  "today": "2026-12-24",
+  "today": "2026-12-27",
   "days_elapsed": 92,
   "total_days": 92,
   "pct_complete": 100.0,
   "expected_trading_days": 65,
   "days_with_runs": 56,
-  "days_with_runs_total": 106,
-  "scheduled_runs": 143,
+  "days_with_runs_total": 107,
+  "scheduled_runs": 144,
   "data_errors": 6,
   "uptime_pct": 86.2,
   "regime_counts": {
     "UNKNOWN": 10,
     "BULL_VOLATILE": 116,
-    "BULL_TRENDING": 28,
+    "BULL_TRENDING": 29,
     "BEAR": 3
   },
   "orders_filled": 10,
@@ -1161,6 +1161,13 @@
       "spy_rsi": null,
       "spy_realised_vol_20d": null,
       "market_regime": "UNKNOWN"
+    },
+    {
+      "run_date": "2026-12-24",
+      "vix_close": 14.819999694824219,
+      "spy_rsi": 56.95291313223121,
+      "spy_realised_vol_20d": 0.20566000461239076,
+      "market_regime": "BULL_TRENDING"
     }
   ]
 }
